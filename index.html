@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>animation login page </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+
+    <div class="terminal-container" id="box">
+        <div id="loginContent">
+            <h2 class="scanline">LOGIN</h2>
+            <input type="text" id="username" placeholder=" USERNAME">
+            <input type="password" id="password" placeholder=" PASSWORD">
+            <button onclick="checkLogin()">login</button>
+            <p id="msg"></p>
+        </div>
+
+        <div id="welcomeContent" style="display: none;">
+            <h1 class="glitch">ACCESS GRANTED</h1>
+            <p style="font-size: 1.5rem; text-shadow: 0 0 10px #00ff41;">สวัสดี ผม นายสุรเชษฐ์ แก้วสูงเนิน เลขที่ 22</p>
+            <button onclick="goBack()" style="background: #ff0000; color: white; border: none; padding: 10px 20px; cursor: pointer; margin-top: 20px; font-family: monospace;">BACK TO LOGIN</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

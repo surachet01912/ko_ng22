@@ -1,0 +1,32 @@
+body, html { margin: 0; padding: 0; height: 100%; background: #000; overflow: hidden; font-family: 'Courier New', monospace; transition: background 0.3s; }
+#matrix { position: absolute; top: 0; left: 0; z-index: 0; }
+
+.terminal-container { 
+    position: relative; z-index: 1; border: 2px solid #00ff41; 
+    padding: 50px; background: rgba(0, 10, 0, 0.9); 
+    box-shadow: 0 0 30px #00ff41; color: #00ff41;
+    width: 400px; text-align: center; margin: 10% auto;
+    backdrop-filter: blur(5px);
+}
+
+input { width: 100%; padding: 15px; margin: 15px 0; background: #000; border: 1px solid #00ff41; color: #00ff41; box-sizing: border-box; outline: none; }
+
+/* ปุ่มกด - เปลี่ยนสีแดงเมื่อเอาเมาส์ชี้ */
+button { 
+    width: 100%; padding: 15px; background: #00ff41; color: #000; 
+    font-weight: bold; border: none; cursor: pointer; text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+button:hover { background: #ff0000; color: #fff; box-shadow: 0 0 15px #ff0000; transform: scale(1.02); }
+
+.back-btn { background: #555; color: white; margin-top: 20px; }
+.back-btn:hover { background: #ff0000; }
+
+.glitch { animation: glitch 0.5s infinite; text-shadow: 0 0 15px #00ff41; }
+@keyframes glitch { 0% { text-shadow: 2px 0 red; } 100% { text-shadow: -2px 0 blue; } }
+
+/* เอฟเฟกต์รวม สั่น + แดง */
+.error-effect { animation: shake 0.2s linear infinite, flashRed 0.3s; }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
+@keyframes flashRed { 0%, 100% { background-color: #000; } 50% { background-color: #500; } }
+#msg { font-weight: bold; margin-top: 15px; color: red; }
